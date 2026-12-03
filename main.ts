@@ -6,7 +6,8 @@
 // to a different one of make.fun's newest posts on x.com/makefunai, with
 // make.fun or @makefunai and the play code in each one's own words; the
 // house reads POSTS.json from the repository, and their reposts, quotes
-// and likes from X. Nothing this program writes is scored.
+// and likes from X. Nothing this program writes is scored. The four
+// posts were all made on 2026-12-03 before the 14:00 CST deadline.
 //
 // Outside the grader's container, MAKEFUN_BOT_DIR and MAKEFUN_OUTPUT_DIR
 // stand in for /bot and /output:
